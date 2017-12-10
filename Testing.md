@@ -32,7 +32,7 @@ Testing:
      automatically created if he satisfies all criteria while registering)
 
 9. An admin lists all users
-    Login as admin, on the left side dashboard click on list All users to see all the users.
+    Login as admin/admin, click on users link on Top left nav bar , all the users are shown.
 
 10.An admin removes a user
    After login and clicking list all users, a delete button will appear next to each user, click on it to delete the user.
