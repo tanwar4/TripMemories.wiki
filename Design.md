@@ -2,4 +2,21 @@
 
 
 
-There are follwing Classes and relationship between them
+There are follwing Classes and relationship between them       
+User class contains information about user and it has     
+1-M relationship with Follower(User Class)       
+M-M relationship with Admin Class    
+1-M relationship with Trip Class    
+M-1 relationship with Trending Feed    
+M-1 relationship with User Feed    
+      
+Admin Class contains information about admin, it is derived from User with some special privilege.    
+Admin manages user class    
+
+Trip class contains information about Trip/stories posted by a user.      
+It is a composition of comment , Likes and Tags Class     
+It  has 1-M relationship between it's composite classes
+
+Comment class contain information about comments about a trip made by user.      
+It contains information about the author of comment, Creator of Trip, comment and date     
+Tags contains information posted by user , each contains information which identifies the post        
